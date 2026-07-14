@@ -1,0 +1,7 @@
+{
+  "format_version": 1,
+  "dataset": "ILSVRC/imagenet-1k",
+  "split": "train",
+  "count": 50,
+  "image_format": "PNG"
+}

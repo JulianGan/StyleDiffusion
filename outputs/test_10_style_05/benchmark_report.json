@@ -1,0 +1,53 @@
+{
+  "status": "FAIL",
+  "single_pass_conditioning": true,
+  "amp_dtype": "torch.bfloat16",
+  "gradient_checkpointing": {
+    "unet": true,
+    "vae": true,
+    "clip": true
+  },
+  "optimizer": {
+    "name": "Adam",
+    "foreach": false
+  },
+  "updates_per_phase": 1,
+  "phases": {
+    "reconstruction": {
+      "mean_forward_seconds": 1.8972263000032399,
+      "mean_backward_seconds": 2.488874799993937,
+      "mean_optimizer_seconds": null,
+      "mean_total_seconds": null,
+      "mean_measured_seconds": 4.386101099997177,
+      "mean_loss": 0.07586993277072906,
+      "optimizer_executed": false,
+      "projected_peak_gb": 15.335570842027664
+    },
+    "disentanglement": {
+      "mean_forward_seconds": 0.7559276000029058,
+      "mean_backward_seconds": 1.6332312999948044,
+      "mean_optimizer_seconds": null,
+      "mean_total_seconds": null,
+      "mean_measured_seconds": 2.3891588999977103,
+      "mean_loss": 1.4707247018814087,
+      "optimizer_executed": false,
+      "projected_peak_gb": 15.398070842027664
+    }
+  },
+  "cuda_memory": {
+    "current_allocated_gb": 3.5606284141540527,
+    "current_reserved_gb": 3.62109375,
+    "peak_allocated_gb": 7.475484848022461,
+    "peak_reserved_gb": 8.744140625
+  },
+  "process_memory": {
+    "rss_gb": 9.222419738769531,
+    "private_gb": 16.323097229003906
+  },
+  "estimated_total_hours": null,
+  "limits": {
+    "max_vram_gb": 14.5,
+    "max_seconds_per_update": 60.0
+  },
+  "error": "Optimizer step skipped because projected VRAM exceeded the safety limit"
+}

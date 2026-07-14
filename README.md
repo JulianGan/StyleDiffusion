@@ -13,3 +13,6 @@ python -m ipykernel install --user --name stylediffusion
 
 ## notes
 Algorithm 1 is done by test 5.
+
+Algorithm 2 is done by test 9, test 10 is useless
+
